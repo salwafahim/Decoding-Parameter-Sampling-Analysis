@@ -1,0 +1,6 @@
+ollama
+pandas
+numpy
+matplotlib
+tqdm
+openpyxl
