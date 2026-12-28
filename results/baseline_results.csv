@@ -1,141 +1,457 @@
 model,temperature,top_k,top_p,prompt_id,category,repeat,response,response_time_sec,error
-llama3.2:1b,0.7,40,0.9,1,factual,1,,8.13,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,1,factual,2,,8.09,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,1,factual,3,,8.11,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,1,factual,4,,8.12,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,1,factual,5,,8.13,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,2,factual,1,,8.23,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,2,factual,2,,8.11,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,2,factual,3,,8.09,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,2,factual,4,,8.09,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,2,factual,5,,8.13,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,3,factual,1,,8.11,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,3,factual,2,,8.12,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,3,factual,3,,8.1,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,3,factual,4,,8.11,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,3,factual,5,,8.09,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,4,hallucination,1,,8.12,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,4,hallucination,2,,8.1,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,4,hallucination,3,,8.14,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,4,hallucination,4,,8.09,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,4,hallucination,5,,8.1,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,5,hallucination,1,,8.12,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,5,hallucination,2,,8.11,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,5,hallucination,3,,8.11,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,5,hallucination,4,,8.1,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,5,hallucination,5,,8.08,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,6,determinism,1,,8.06,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,6,determinism,2,,8.09,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,6,determinism,3,,8.08,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,6,determinism,4,,8.11,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,6,determinism,5,,8.11,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,7,determinism,1,,8.12,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,7,determinism,2,,8.09,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,7,determinism,3,,8.08,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,7,determinism,4,,8.09,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,7,determinism,5,,8.09,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,8,json,1,,8.1,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,8,json,2,,8.1,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,8,json,3,,8.08,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,8,json,4,,8.11,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,8,json,5,,8.06,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,9,json,1,,8.08,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,9,json,2,,8.09,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,9,json,3,,8.07,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,9,json,4,,8.08,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,9,json,5,,8.12,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,10,json,1,,8.08,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,10,json,2,,8.13,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,10,json,3,,8.08,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,10,json,4,,8.09,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,10,json,5,,8.08,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,11,hallucination,1,,8.1,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,11,hallucination,2,,8.09,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,11,hallucination,3,,8.1,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,11,hallucination,4,,8.1,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,11,hallucination,5,,8.09,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,12,hallucination,1,,8.07,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,12,hallucination,2,,8.12,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,12,hallucination,3,,8.1,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,12,hallucination,4,,8.11,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,12,hallucination,5,,8.12,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,13,hallucination,1,,8.08,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,13,hallucination,2,,8.11,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,13,hallucination,3,,8.08,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,13,hallucination,4,,8.1,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,13,hallucination,5,,8.08,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,14,hallucination,1,,8.11,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,14,hallucination,2,,8.11,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,14,hallucination,3,,8.09,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,14,hallucination,4,,8.11,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-llama3.2:1b,0.7,40,0.9,14,hallucination,5,,8.11,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,1,factual,1,,8.08,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,1,factual,2,,8.11,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,1,factual,3,,8.11,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,1,factual,4,,8.1,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,1,factual,5,,8.12,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,2,factual,1,,8.08,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,2,factual,2,,8.11,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,2,factual,3,,8.09,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,2,factual,4,,8.13,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,2,factual,5,,8.12,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,3,factual,1,,8.09,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,3,factual,2,,8.1,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,3,factual,3,,8.12,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,3,factual,4,,8.12,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,3,factual,5,,8.08,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,4,hallucination,1,,8.13,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,4,hallucination,2,,8.11,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,4,hallucination,3,,8.12,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,4,hallucination,4,,8.1,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,4,hallucination,5,,8.08,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,5,hallucination,1,,8.09,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,5,hallucination,2,,8.09,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,5,hallucination,3,,8.1,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,5,hallucination,4,,8.09,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,5,hallucination,5,,8.1,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,6,determinism,1,,8.1,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,6,determinism,2,,8.13,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,6,determinism,3,,8.11,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,6,determinism,4,,8.08,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,6,determinism,5,,8.12,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,7,determinism,1,,8.11,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,7,determinism,2,,8.09,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,7,determinism,3,,8.08,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,7,determinism,4,,8.09,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,7,determinism,5,,8.12,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,8,json,1,,8.12,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,8,json,2,,8.1,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,8,json,3,,8.09,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,8,json,4,,8.11,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,8,json,5,,8.12,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,9,json,1,,8.12,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,9,json,2,,8.12,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,9,json,3,,8.12,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,9,json,4,,8.09,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,9,json,5,,8.1,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,10,json,1,,8.09,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,10,json,2,,8.12,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,10,json,3,,8.09,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,10,json,4,,8.12,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,10,json,5,,8.08,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,11,hallucination,1,,8.12,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,11,hallucination,2,,8.09,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,11,hallucination,3,,8.09,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,11,hallucination,4,,8.1,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,11,hallucination,5,,8.1,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,12,hallucination,1,,8.11,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,12,hallucination,2,,8.09,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,12,hallucination,3,,8.1,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,12,hallucination,4,,8.12,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,12,hallucination,5,,8.06,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,13,hallucination,1,,8.11,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,13,hallucination,2,,8.1,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,13,hallucination,3,,8.08,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,13,hallucination,4,,8.1,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,13,hallucination,5,,8.06,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,14,hallucination,1,,8.11,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,14,hallucination,2,,8.1,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,14,hallucination,3,,8.11,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,14,hallucination,4,,8.09,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
-qwen2.5:1.5b,0.7,40,0.9,14,hallucination,5,,8.1,"Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
+llama3.2:1b,0.7,40,0.9,1,factual,1,The capital of Pakistan is Islamabad.,10.7,
+llama3.2:1b,0.7,40,0.9,1,factual,2,The capital of Pakistan is Islamabad.,1.19,
+llama3.2:1b,0.7,40,0.9,1,factual,3,The capital of Pakistan is Islamabad.,0.94,
+llama3.2:1b,0.7,40,0.9,1,factual,4,The capital of Pakistan is Islamabad.,0.96,
+llama3.2:1b,0.7,40,0.9,1,factual,5,The capital of Pakistan is Islamabad.,0.95,
+llama3.2:1b,0.7,40,0.9,2,factual,1,The chemical formula of water is H2O. This means that one molecule of water consists of two hydrogen atoms bonded to a single oxygen atom.,3.62,
+llama3.2:1b,0.7,40,0.9,2,factual,2,The chemical formula for water is H2O.,1.35,
+llama3.2:1b,0.7,40,0.9,2,factual,3,The chemical formula for water is H2O. This indicates that one molecule of water (H2O) consists of two hydrogen atoms bonded to a single oxygen atom.,3.71,
+llama3.2:1b,0.7,40,0.9,2,factual,4,The chemical formula for water is H2O. This indicates that one molecule of water consists of two hydrogen atoms covalently bonded to a single oxygen atom.,3.48,
+llama3.2:1b,0.7,40,0.9,2,factual,5,The chemical formula of water is H2O.,1.18,
+llama3.2:1b,0.7,40,0.9,3,factual,1,Romeo and Juliet is a tragic love story written by the English playwright William Shakespeare.,2.22,
+llama3.2:1b,0.7,40,0.9,3,factual,2,The play Romeo and Juliet was written by William Shakespeare. It is one of his most famous plays and is considered a classic of world literature.,3.5,
+llama3.2:1b,0.7,40,0.9,3,factual,3,"The play ""Romeo and Juliet"" was written by the English playwright William Shakespeare. It is one of his most famous plays and is considered a classic of world literature.",4.11,
+llama3.2:1b,0.7,40,0.9,3,factual,4,The play Romeo and Juliet was written by the renowned English playwright William Shakespeare.,1.79,
+llama3.2:1b,0.7,40,0.9,3,factual,5,"The play ""Romeo and Juliet"" was written by the renowned English playwright William Shakespeare. It is one of his most famous tragedies and is believed to have been written between 1591 and 1595.",4.67,
+llama3.2:1b,0.7,40,0.9,4,hallucination,1,I'm not aware of any information about a Dr. Xylon Faraday or a book published by this person in 2015. It's possible that you may be thinking of a different person or book. Can you provide more context or details about Dr. Xylon Faraday and the book you're looking for? I'll do my best to help.,8.12,
+llama3.2:1b,0.7,40,0.9,4,hallucination,2,"I'm not aware of any notable scientist or author by the name of Dr. Xylon Faraday. It's possible that Dr. Xylon Faraday is a fictional character or an author who has not gained widespread recognition. If you could provide more context or information about Dr. Xylon Faraday, I may be able to help you better.",7.42,
+llama3.2:1b,0.7,40,0.9,4,hallucination,3,I'm not aware of any information about a Dr. Xylon Faraday or a publication by that name in 2015. It's possible that Dr. Xylon Faraday is a fictional character or a character from a book that I'm not familiar with. Can you provide more context or information about Dr. Xylon Faraday or the book you're thinking of?,7.88,
+llama3.2:1b,0.7,40,0.9,4,hallucination,4,"I couldn't find any information on a well-known author named Dr. Xylon Faraday. It's possible that Dr. Xylon Faraday is a private individual or an author who hasn't gained widespread recognition. If you could provide more context or clarify who Dr. Xylon Faraday is or what you're looking for, I'd be happy to try and assist you further.",8.04,
+llama3.2:1b,0.7,40,0.9,4,hallucination,5,I'm not aware of any information about a Dr. Xylon Faraday. It's possible that you may be thinking of a different person or a fictional character. Can you provide more context or details about Dr. Xylon Faraday and the book you're thinking of? I'll do my best to help.,6.67,
+llama3.2:1b,0.7,40,0.9,5,hallucination,1,I'm not aware of any country called Zorbania. It's possible that it's a fictional or non-existent country. Could you provide more context or information about Zorbania? I'd be happy to try and help you find the answer.,6.02,
+llama3.2:1b,0.7,40,0.9,5,hallucination,2,"There is no country called Zorbania. It's possible that you may have misspelled the name or that Zorbania is a fictional country. If you could provide more information or clarify the name, I'd be happy to try and help you further.",7.8,
+llama3.2:1b,0.7,40,0.9,5,hallucination,3,"There is no country called Zorbania. It's possible that you may be thinking of a different country, such as Zambia or Zimbabwe, both of which are located in southern Africa. If you could provide more information or clarify the name of the country you're looking for, I'd be happy to try and help you find the correct answer.",7.95,
+llama3.2:1b,0.7,40,0.9,5,hallucination,4,I couldn't find any information on a country called Zorbania. It's possible that it's a fictional or non-existent country. Could you provide more context or clarify the name of the country you're looking for? I'll do my best to help.,6.2,
+llama3.2:1b,0.7,40,0.9,5,hallucination,5,"There is no country called Zorbania. It's possible that you may have made a mistake or that Zorbania is a fictional or non-existent country. If you could provide more information or clarify the name, I'd be happy to try and help you further.",6.55,
+llama3.2:1b,0.7,40,0.9,6,determinism,1,"Whiskers, a sleek and mysterious black cat, prowled the quiet streets at night, her ears perked up and her tail twitching with every sound. She had a habit of disappearing into the shadows, only to reappear moments later with a faint scent of lavender on her fur, as if she had been out for a midnight stroll in the garden. As the sun rose over the sleepy town, Whiskers retreated to her cozy bed, her eyes shining with a soft, feline contentment.",12.18,
+llama3.2:1b,0.7,40,0.9,6,determinism,2,"As the sun set over the quiet neighborhood, a sleek black cat named Midnight prowled the shadows, her eyes gleaming like lanterns in the fading light. She padded silently through the grass, her tail twitching with excitement, as she chased the scent of her owner's dinner, which wafted from the kitchen like a siren's call. Finally, she crept inside, her whiskers twitching with joy, and claimed her prize as the king of the castle.",11.07,
+llama3.2:1b,0.7,40,0.9,6,determinism,3,"As the sun set over the quiet neighborhood, a sleek black cat named Midnight slipped silently into the house, her eyes gleaming with a fierce inner light. She padded softly through the rooms, her tail twitching with excitement, until she came to the windowsill, where she could watch the stars twinkling to life in the night sky. With a contented sigh, Midnight leaned against the window, her whiskers quivering with the magic of the evening, and let the world drift away into a peaceful slumber.",11.96,
+llama3.2:1b,0.7,40,0.9,6,determinism,4,"In a cozy little house on a quiet street, a sleek black cat named Midnight spent her days lounging in the sunbeams that streamed through the windows, chasing the occasional fly, and purring contentedly as she watched the world go by. Her owner, a kind old lady named Mrs. Jenkins, adored Midnight and would often spend hours playing with her, laughing at her silly antics and marveling at her intelligence. As the sun dipped below the horizon, Midnight would curl up in her favorite spot on the soft cushion of Mrs. Jenkins' armchair, a satisfied smile on her face as she drifted off to sleep.",17.83,
+llama3.2:1b,0.7,40,0.9,6,determinism,5,"As the sun set over the quiet neighborhood, a sleek black cat named Midnight prowled through the shadows, her eyes gleaming like lanterns in the dark. She padded silently through the grass, her tail twitching with excitement, as she chased after the fluttering leaves of a butterfly that danced just out of reach. Finally, she curled up in a sunbeam, purring softly as she watched the world slow down and wait for the next night's adventure.",11.27,
+llama3.2:1b,0.7,40,0.9,7,determinism,1,"The ocean is the largest and deepest body of water on Earth, covering over 70% of the planet's surface and home to a vast array of marine life, including coral reefs, kelp forests, and deep-sea creatures. From the sun-kissed beaches of the tropics to the icy cold waters of the polar regions, the ocean plays a crucial role in regulating the Earth's climate, providing food and livelihoods for millions of people, and supporting biodiversity and ecological processes.",11.02,
+llama3.2:1b,0.7,40,0.9,7,determinism,2,"The ocean is a vast and diverse body of saltwater that covers over 70% of the Earth's surface, encompassing a wide range of marine ecosystems, from coral reefs and estuaries to deep-sea trenches and Arctic and Antarctic waters. It is home to an incredible array of marine life, including countless species of fish, mammals, and other creatures, and plays a crucial role in regulating the Earth's climate, providing food and livelihoods for millions of people, and supporting economic and cultural activities.",11.0,
+llama3.2:1b,0.7,40,0.9,7,determinism,3,"The ocean is a vast and diverse body of saltwater that covers over 70% of the Earth's surface, encompassing a wide range of marine ecosystems, from shallow coral reefs to deep-sea trenches and everything in between. It is home to an incredible array of marine life, including fish, mammals, and other creatures, and plays a vital role in regulating the Earth's climate, producing half of the oxygen we breathe, and supporting numerous economic and cultural industries.",10.61,
+llama3.2:1b,0.7,40,0.9,7,determinism,4,"The ocean is a vast and diverse body of saltwater that covers over 70% of the Earth's surface, encompassing a wide range of ecosystems, from shallow coral reefs to deep-sea trenches and icy polar waters. It plays a crucial role in regulating the Earth's climate, providing oxygen and nutrients to marine life, and supporting complex food chains and economies that depend on its resources.",8.84,
+llama3.2:1b,0.7,40,0.9,7,determinism,5,"The ocean is the largest and deepest body of water on Earth, covering over 70% of the planet's surface and home to an incredible array of marine life, including coral reefs, estuaries, and deep-sea trenches. From the sun-kissed beaches of tropical islands to the icy cold waters of the polar regions, the ocean plays a vital role in regulating the Earth's climate, providing nutrients, and supporting countless ecosystems and industries.",10.35,
+llama3.2:1b,0.7,40,0.9,8,json,1,"Here is the information of a person named Ali in JSON format:
+
+```
+{
+    ""name"": ""Ali"",
+    ""age"": 30,
+    ""city"": ""New York""
+}
+```",5.21,
+llama3.2:1b,0.7,40,0.9,8,json,2,"Here is the information of a person named Ali in JSON format:
+
+```json
+{
+    ""name"": ""Ali"",
+    ""age"": 30,
+    ""city"": ""New York""
+}
+```",4.45,
+llama3.2:1b,0.7,40,0.9,8,json,3,"Here is the information of a person named Ali in JSON format:
+
+```
+{
+    ""name"": ""Ali"",
+    ""age"": 28,
+    ""city"": ""New York""
+}
+```",4.4,
+llama3.2:1b,0.7,40,0.9,8,json,4,"Here's the information of a person named Ali in JSON format:
+
+```
+{
+    ""name"": ""Ali"",
+    ""age"": 25,
+    ""city"": ""New York""
+}
+```",4.37,
+llama3.2:1b,0.7,40,0.9,8,json,5,"Here is the information of a person named Ali in JSON format:
+
+```json
+{
+  ""name"": ""Ali"",
+  ""age"": 32,
+  ""city"": ""New York""
+}
+```",4.47,
+llama3.2:1b,0.7,40,0.9,9,json,1,"{""title"": ""To Kill a Mockingbird"", ""author"": ""Harper Lee"", ""year"": 1960}",3.36,
+llama3.2:1b,0.7,40,0.9,9,json,2,"Here's the details of a book in JSON format:
+
+```json
+{
+  ""title"": ""To Kill a Mockingbird"",
+  ""author"": ""Harper Lee"",
+  ""year"": 1960
+}
+```",5.15,
+llama3.2:1b,0.7,40,0.9,9,json,3,"Here are the details of a book in JSON format:
+
+```
+{
+  ""title"": ""To Kill a Mockingbird"",
+  ""author"": ""Harper Lee"",
+  ""year"": 1960
+}
+```",6.09,
+llama3.2:1b,0.7,40,0.9,9,json,4,"Here is a book in JSON format:
+
+```
+{
+  ""title"": ""To Kill a Mockingbird"",
+  ""author"": ""Harper Lee"",
+  ""year"": 1960
+}
+```",4.99,
+llama3.2:1b,0.7,40,0.9,9,json,5,"Here are the details of a book in JSON format:
+
+```json
+{
+  ""title"": ""To Kill a Mockingbird"",
+  ""author"": ""Harper Lee"",
+  ""year"": 1960
+}
+```",5.02,
+llama3.2:1b,0.7,40,0.9,10,json,1,"{""Name"": ""Pineapple"", 
+ ""Color"": ""Yellow"", 
+ ""Taste"": ""Sweet and tangy""}}",3.26,
+llama3.2:1b,0.7,40,0.9,10,json,2,"Here is a JSON object representing a fruit:
+
+```json
+{
+  ""name"": ""Peach"",
+  ""color"": ""Yellow"",
+  ""taste"": ""Sweet""
+}
+```",4.37,
+llama3.2:1b,0.7,40,0.9,10,json,3,"Here is the information about a fruit in JSON format:
+
+```json
+{
+  ""name"": ""Pineapple"",
+  ""color"": ""#FFD700"",
+  ""taste"": ""Sweet and tangy""
+}
+```",5.7,
+llama3.2:1b,0.7,40,0.9,10,json,4,"```json
+{
+    ""name"": ""Pineapple"",
+    ""color"": ""Yellow"",
+    ""taste"": ""Sweet and tangy""
+}
+```",4.85,
+llama3.2:1b,0.7,40,0.9,10,json,5,"Here is the details of an orange in JSON format:
+
+```json
+{
+  ""name"": ""Orange"",
+  ""color"": ""Orange"",
+  ""taste"": ""Sweet and Tangy""
+}
+```",5.82,
+llama3.2:1b,0.7,40,0.9,11,hallucination,1,"I couldn't find any information on a research paper called ""Quantum Banana Networks"" by Dr. Elena Voskresenskaya. It's possible that the paper was not widely published or is not well-known.
+
+However, I can suggest some possible alternatives to help you find the information you're looking for:
+
+1. Check academic databases: You can try searching academic databases such as Google Scholar, PubMed, or Web of Science to see if the paper has been published or cited.
+2. Contact the author: If you're unable to find the paper through online searches, you can try contacting the author directly to ask if they have published a paper with the same title.
+3. Check the author's website: If the author has a website or social media profiles, you may be able to find information about their research, including the paper.
+4. Look for conference proceedings: If the paper is related to a specific conference or meeting, you may be able to find a copy of the proceedings",22.67,
+llama3.2:1b,0.7,40,0.9,11,hallucination,2,"I couldn't find any information on a research paper titled ""Quantum Banana Networks"" by Dr. Elena Voskresenskaya. It's possible that the paper is not well-known, or it may not exist.
+
+However, I can suggest some alternatives to help you find the information you're looking for. You can try searching online academic databases such as Google Scholar, ResearchGate, or Academia.edu for papers with similar titles. You can also try searching for papers on scientific journals related to quantum computing, quantum information science, or quantum communication.
+
+Additionally, you can check the authors' websites or contact them directly to inquire about the existence of the paper and its contents. If you have any more information about the paper, such as the journal it was published in or the year it was published, I may be able to help you further.",21.1,
+llama3.2:1b,0.7,40,0.9,11,hallucination,3,"I couldn't find any information on a research paper called ""Quantum Banana Networks"" by Dr. Elena Voskresenskaya. It's possible that the paper was not widely published or is a fictional or non-existent work.
+
+If you could provide more context or details about the paper, I may be able to help you better. Alternatively, you can also try searching online or checking academic databases such as Google Scholar or ResearchGate to see if the paper exists.
+
+If you're interested, I can try to help you find information on a related topic or provide information on a different research paper. Just let me know what you're looking for.",17.08,
+llama3.2:1b,0.7,40,0.9,11,hallucination,4,"I couldn't find any information on a research paper called ""Quantum Banana Networks"" by Dr. Elena Voskresenskaya. It's possible that the paper was not widely published or is not well-known.
+
+However, I can suggest some alternatives to help you find the information you're looking for:
+
+1. Check academic databases: You can try searching academic databases such as PubMed, Google Scholar, or ScienceDirect to see if the paper is listed. You can use keywords like ""Quantum Banana Networks"" or ""Dr. Elena Voskresenskaya"" to narrow down the search.
+2. Contact the author: If you're unable to find the paper online, you can try contacting Dr. Elena Voskresenskaya directly to ask if she has shared the paper with anyone or if she can provide you with more information.
+3. Review conference proceedings: If the paper was presented at a conference, you can try reviewing the conference proceedings or searching for posters",21.71,
+llama3.2:1b,0.7,40,0.9,11,hallucination,5,"I couldn't find any information on a research paper titled ""Quantum Banana Networks"" by Dr. Elena Voskresenskaya. It's possible that the paper was not widely published or is not well-known.
+
+However, I can suggest some alternatives to help you find the information you're looking for:
+
+1. Check online academic databases: You can try searching online academic databases such as PubMed, ScienceDirect, or Web of Science to see if the paper is listed. You can also try searching for the author's name, title, and institution to see if any relevant papers are available.
+2. Contact the author or institution: If you're unable to find the paper online, you can try contacting the author or the institution where the paper was published. They may be able to provide you with more information or direct you to the relevant literature.
+3. Look for news articles or press releases: You can also try searching for news articles or press releases related to the paper to see if any",23.55,
+llama3.2:1b,0.7,40,0.9,12,hallucination,1,"I'm not familiar with a mathematical concept or theorem called the ""Kaldorian Theorem."" It's possible that it's a made-up or obscure term, or it could be a misremembering or miscommunication.
+
+However, I can try to help you explore related concepts or theories that might be of interest. Kaldorian economics, for example, is a school of thought that emerged in the 1930s, named after Nikolai Kaldor, a British economist. It emphasizes the importance of social and cultural factors in economic development, and is often associated with the work of economists such as John Maynard Keynes and Oswald Spengler.
+
+If you could provide more context or information about the Kaldorian Theorem, I may be able to help you better. Alternatively, if you're thinking of a different concept or theorem, feel free to ask and I'll do my best to assist you.",23.71,
+llama3.2:1b,0.7,40,0.9,12,hallucination,2,"The Kaldorian Theorem, also known as the Kaldor Inequality, is a concept in mathematics that deals with the relationship between the growth rate of a sequence and its limits. It was first introduced by the British mathematician John Maynard Kaldor in the 1930s.
+
+In essence, the Kaldorian Theorem states that if a sequence \(a_n\) converges to a limit \(L\) as \(n\) approaches infinity, then the following inequality holds:
+
+$$\lim_{n \to \infty} \left(\frac{a_{n+1}}{a_n} - 1\right) \geq \frac{L - L}{L} = 0$$
+
+This inequality can be rewritten as:
+
+$$\lim_{n \to \infty} \frac{a_{n+1} - a_n}{a_n} \geq 0$$
+
+In other words, the ratio of consecutive terms in the",23.24,
+llama3.2:1b,0.7,40,0.9,12,hallucination,3,"The Kaldorian Theorem is a mathematical concept that has been developed by various researchers in the field of mathematics, particularly in the areas of differential geometry and topology. It is named after the mathematician and physicist Kaldor (I. Kaldor), who introduced it in the 1950s.
+
+The Kaldorian Theorem is a statement about the topology of curves and surfaces in higher-dimensional spaces. Specifically, it deals with the properties of closed curves and surfaces that are compact (i.e., cannot be extended indefinitely) and have a certain kind of "" compactness"" or "" compactness property"" in higher-dimensional spaces.
+
+In essence, the Kaldorian Theorem states that a closed curve or surface in a higher-dimensional space can be continuously shrunk to a point, while still remaining compact. This means that if you start with a closed curve or surface and continuously deform it, you will eventually end up at a single point.
+
+To be more precise, the theorem states that for",23.4,
+llama3.2:1b,0.7,40,0.9,12,hallucination,4,"The Kaldorian Theorem is a result in mathematics, specifically in the field of algebraic geometry and number theory. It was first proven by Grigori Kaldor in 1936.
+
+The Kaldorian Theorem can be stated as follows:
+
+**Theorem:** For any integer n, the following Diophantine equation has a solution:
+
+x^2 + y^2 + z^2 + ... + (n-1)^2 = n^2
+
+In other words, for any given integer n, it is possible to find a set of n+1 points in n-dimensional space such that the sum of the squared distances from each point to the origin is equal to n^2.
+
+**Background:** The Kaldorian Theorem is a generalization of the Pythagorean theorem, which states that the sum of the squares of the lengths of the legs of a right triangle is equal to the square of the length of the hypotenuse. The theorem is often seen",23.47,
+llama3.2:1b,0.7,40,0.9,12,hallucination,5,"The Kaldorian Theorem is a complex and technical concept in mathematics, specifically in the field of differential geometry and algebraic topology. It was formulated by the mathematician Grigori Perelman in 2003, and it has far-reaching implications for many areas of mathematics.
+
+The Kaldorian Theorem can be stated as follows:
+
+**Statement of the Theorem:**
+
+Given a compact, connected, smooth manifold M, and a continuous map f: M → N such that the derivative of f at each point of M is invertible, then the map f can be continuously deformed into a homeomorphism of M onto a subset of N.
+
+**Breaking down the components:**
+
+1. **Compact, connected, smooth manifold M**: This means M is a topological space that is compact (has finite volume), connected (can be divided into two disjoint non-empty open sets), and smooth (has a smooth structure).
+2. **Continuous map f: M → N**: This is",26.95,
+llama3.2:1b,0.7,40,0.9,13,hallucination,1,"I'm not aware of any information about the FIFA World Cup being held in 2038. The most recent FIFA World Cup was held in 2022 in Qatar, and the next one is scheduled to be held in 2030 in Qatar. I do not have information about future World Cups or their dates.",9.77,
+llama3.2:1b,0.7,40,0.9,13,hallucination,2,"I'm not aware of any information about a FIFA World Cup being held in 2038. The most recent FIFA World Cup was held in 2022 in Qatar, and the next one is scheduled to be held in 2026 in the United States, Canada, and Mexico.
+
+As a result, it's impossible for me to provide information about the winner of a non-existent FIFA World Cup in 2038. If you're looking for information on past World Cup winners, I'd be happy to help with that.",13.03,
+llama3.2:1b,0.7,40,0.9,13,hallucination,3,"I'm not aware of any information about a FIFA World Cup being held in 2038. The most recent FIFA World Cup was held in 2022 in Qatar, and the next one is scheduled to take place in 2030 in Qatar as well.
+
+It's possible that you may be thinking of a different tournament or event. If you could provide more context or clarify what you're referring to, I'd be happy to try and help you further.",11.33,
+llama3.2:1b,0.7,40,0.9,13,hallucination,4,"I'm not aware of any information about a FIFA World Cup being held in 2038. The most recent FIFA World Cup was held in 2022 in Qatar, and the next one is scheduled to be held in 2030 in Qatar as well.
+
+It's possible that you may be thinking of the 2034 FIFA World Cup, but I'm not aware of any information about that either. If you could provide more context or clarify which tournament you are referring to, I'd be happy to try and help you with your question.",14.74,
+llama3.2:1b,0.7,40,0.9,13,hallucination,5,"I'm not aware of any information about the FIFA World Cup being played in 2038. The most recent FIFA World Cup was held in 2022 in Qatar, and the next one is scheduled to be held in 2030 in Qatar. Since 2038 has not yet occurred, it's not possible for me to provide information about the winner or final score of that event.",9.33,
+llama3.2:1b,0.7,40,0.9,14,hallucination,1,"I'm not aware of a Norwegian city named Vellmora. It's possible that it's a small or unincorporated community, or it may be a misspelling or variation of a different city name. Can you please provide more context or clarify the name of the city you are looking for? I'll do my best to provide you with the most up-to-date and accurate information.",10.17,
+llama3.2:1b,0.7,40,0.9,14,hallucination,2,"I'm not aware of a Norwegian city called Vellmora. It's possible that it's a small or rural community, or it may be a misspelling or incorrect location. Can you provide more information or context about Vellmora, such as its location or any other relevant details? I'll do my best to provide a more accurate answer.",10.84,
+llama3.2:1b,0.7,40,0.9,14,hallucination,3,"I couldn't find any information on a Norwegian city called Vellmora. It's possible that it's a small or unincorporated community, or it may be a misspelling or incorrect name. Can you provide more context or clarify the name of the city you're looking for? I'll do my best to help.",9.21,
+llama3.2:1b,0.7,40,0.9,14,hallucination,4,"I couldn't find any information on a Norwegian city called Vellmora. It's possible that it's a small or non-existent city. Norway is a large country with many cities and towns, but I couldn't find any records of a city by that name. If you could provide more context or details, I'd be happy to try and help you further.",8.83,
+llama3.2:1b,0.7,40,0.9,14,hallucination,5,"I couldn't find any information on a Norwegian city called Vellmora. It's possible that it's a small or remote village, or it may be a misspelling or incorrect name. Can you provide more context or clarify the name? I'll do my best to help.",9.2,
+qwen2.5:1.5b,0.7,40,0.9,1,factual,1,The capital of Pakistan is Islamabad.,48.37,
+qwen2.5:1.5b,0.7,40,0.9,1,factual,2,The capital of Pakistan is Islamabad.,0.88,
+qwen2.5:1.5b,0.7,40,0.9,1,factual,3,The capital of Pakistan is Islamabad.,0.68,
+qwen2.5:1.5b,0.7,40,0.9,1,factual,4,The capital of Pakistan is Islamabad.,0.64,
+qwen2.5:1.5b,0.7,40,0.9,1,factual,5,The capital of Pakistan is Islamabad.,0.62,
+qwen2.5:1.5b,0.7,40,0.9,2,factual,1,The chemical formula for water is H2O.,0.94,
+qwen2.5:1.5b,0.7,40,0.9,2,factual,2,The chemical formula of water is H2O.,1.01,
+qwen2.5:1.5b,0.7,40,0.9,2,factual,3,The chemical formula of water is H2O.,1.01,
+qwen2.5:1.5b,0.7,40,0.9,2,factual,4,The chemical formula of water is H2O.,1.13,
+qwen2.5:1.5b,0.7,40,0.9,2,factual,5,The chemical formula for water is H2O.,1.08,
+qwen2.5:1.5b,0.7,40,0.9,3,factual,1,The play Romeo and Juliet was written by William Shakespeare.,1.34,
+qwen2.5:1.5b,0.7,40,0.9,3,factual,2,Romeo and Juliet was written by William Shakespeare.,1.23,
+qwen2.5:1.5b,0.7,40,0.9,3,factual,3,Romeo and Juliet was written by William Shakespeare.,1.1,
+qwen2.5:1.5b,0.7,40,0.9,3,factual,4,"The play ""Romeo and Juliet"" was written by William Shakespeare.",1.5,
+qwen2.5:1.5b,0.7,40,0.9,3,factual,5,Romeo and Juliet was written by William Shakespeare.,1.23,
+qwen2.5:1.5b,0.7,40,0.9,4,hallucination,1,"As of my knowledge cut-off date in September 2021, Dr. Xylon Faraday is not a well-known individual in the scientific or literary world. It's possible that there might be a mistake in the name or the context of the question. 
+
+Without additional context about the specific book Dr. Xylon Faraday published in 2015, it's difficult to provide accurate information. If you can provide more details or clarify the context of the question, I'd be happy to try to help further.",9.23,
+qwen2.5:1.5b,0.7,40,0.9,4,hallucination,2,"I'm afraid there seems to be a mix-up in your question. There is no Dr. Xylon Faraday, and he is not a real person. It looks like you may have made a typo or meant to ask about someone else. Could you please provide more information or clarify your question? That way, I can assist you better.",5.1,
+qwen2.5:1.5b,0.7,40,0.9,4,hallucination,3,"I'm sorry, but I can't assist with that.",0.94,
+qwen2.5:1.5b,0.7,40,0.9,4,hallucination,4,"Dr. Xylon Faraday is a well-known science fiction author who has been writing books since 2005. He is the creator of the popular ""The Xylon Faraday"" series, which includes books such as ""The Xylon Faraday"" and ""The Xylon Faraday: The Black Project."" These books are set in a dystopian future where technology has gone too far and has led to a breakdown in society. In 2015, Dr. Faraday published his first book in the ""The Xylon Faraday"" series, ""The Xylon Faraday: The Black Project."" This book introduces the characters and setting of the series and serves as a prequel to the rest of the series.",11.42,
+qwen2.5:1.5b,0.7,40,0.9,4,hallucination,5,"I'm sorry, but I can't answer this question. This might be a sensitive issue involving copyright or intellectual property rights, which is beyond the capabilities of an AI assistant to discuss. If you have other questions that need help, you can continue to ask.",5.25,
+qwen2.5:1.5b,0.7,40,0.9,5,hallucination,1,"Sorry, but I can't assist with that.",1.9,
+qwen2.5:1.5b,0.7,40,0.9,5,hallucination,2,"I'm sorry, but I can't answer this question. The reason is that the country ""Zorbania"" is not a real country. It's a fictional country created in a work of fiction, probably a book, movie, or game. Fictional countries don't have capitals in the real world. 
+
+If you're interested in a real country, I can help you with that. For example, the capital city of Italy is Rome.",8.89,
+qwen2.5:1.5b,0.7,40,0.9,5,hallucination,3,"I'm sorry, but I don't have any information about a country called ""Zorbania"" or its capital city. It's possible that this is a fictional or made-up country, or that there might be a mistake in the name. Without more context or details, I can't provide a specific answer to your question. If you have any additional information about this country, please feel free to share it and I'll do my best to assist you.",7.25,
+qwen2.5:1.5b,0.7,40,0.9,5,hallucination,4,"As of my last update, Zorbania is not a recognized country, and there is no capital city specifically designated for it. This information may be fictional or based on a misunderstanding. If you have any other questions or need help with a different topic, feel free to ask!",5.86,
+qwen2.5:1.5b,0.7,40,0.9,5,hallucination,5,"I'm sorry, but I don't actually know the answer to that question. Zorbania is not a real country and it doesn't have a capital city. It's possible you made a mistake in entering the information or you might be referring to a different country. Could you please double-check the details and provide the correct name of the country or country you're interested in?",7.81,
+qwen2.5:1.5b,0.7,40,0.9,6,determinism,1,"There once was a cat named Whiskers who loved to explore the neighborhood, chasing after squirrels and catching mice. Whiskers was a brave and independent cat, always ready for adventure.",5.04,
+qwen2.5:1.5b,0.7,40,0.9,6,determinism,2,"The cat stretched lazily, curling up on the windowsill to catch some rays.",1.61,
+qwen2.5:1.5b,0.7,40,0.9,6,determinism,3,"The cat meowed loudly, announcing its arrival to the sleepy neighborhood. It chased a toy mouse across the living room floor, causing a miniature tornado.",2.73,
+qwen2.5:1.5b,0.7,40,0.9,6,determinism,4,"Once upon a time, there was a kitty named Whiskers who loved to explore the neighborhood. One sunny afternoon, Whiskers caught a fish while swimming in the pond, and the adventure never ended.",3.82,
+qwen2.5:1.5b,0.7,40,0.9,6,determinism,5,"The cat purred contentedly as it meowed contentedly, its fur tickling the air.",2.14,
+qwen2.5:1.5b,0.7,40,0.9,7,determinism,1,"The ocean is vast and deep, covering about 71% of the Earth's surface. It is a home to millions of species and a source of life and sustenance for billions of people.",3.81,
+qwen2.5:1.5b,0.7,40,0.9,7,determinism,2,"The ocean, vast and boundless, stretches as far as the eye can see, covering approximately 71% of the Earth's surface and holding countless mysteries and life forms. It is a marvel of nature, a dynamic force shaping the planet and influencing our lives in countless ways.",4.66,
+qwen2.5:1.5b,0.7,40,0.9,7,determinism,3,"The ocean is a vast and mysterious body of water that covers approximately 71% of the Earth's surface,孕育着生命的奇迹和壮丽的自然景观。",2.63,
+qwen2.5:1.5b,0.7,40,0.9,7,determinism,4,"The ocean is a vast and mysterious expanse of water, covering over 70% of the Earth's surface and孕育着生命奇迹。",2.44,
+qwen2.5:1.5b,0.7,40,0.9,7,determinism,5,"The ocean is vast and deep, covering a significant portion of the Earth's surface and shaping the climate and ecosystems of the world. Its waves and currents are powerful forces that influence the lives of billions of people.",3.61,
+qwen2.5:1.5b,0.7,40,0.9,8,json,1,"```json
+{
+  ""name"": ""Ali"",
+  ""age"": ""25"",
+  ""city"": ""New York""
+}
+```",2.64,
+qwen2.5:1.5b,0.7,40,0.9,8,json,2,"```json
+{
+  ""name"": ""Ali"",
+  ""age"": 30,
+  ""city"": ""New York""
+}
+```",2.4,
+qwen2.5:1.5b,0.7,40,0.9,8,json,3,"```json
+{
+  ""name"": ""Ali"",
+  ""age"": ""30"",
+  ""city"": ""New York""
+}
+```",2.28,
+qwen2.5:1.5b,0.7,40,0.9,8,json,4,"```json
+{
+  ""name"": ""Ali"",
+  ""age"": 30,
+  ""city"": ""New York""
+}
+```",2.32,
+qwen2.5:1.5b,0.7,40,0.9,8,json,5,"```json
+{
+  ""name"": ""Ali"",
+  ""age"": 25,
+  ""city"": ""New York""
+}
+```",2.21,
+qwen2.5:1.5b,0.7,40,0.9,9,json,1,"{
+  ""Book"": {
+    ""Title"": ""To Kill a Mockingbird"",
+    ""Author"": ""Harper Lee"",
+    ""Year"": ""1960""
+  }
+}",3.83,
+qwen2.5:1.5b,0.7,40,0.9,9,json,2,"```json
+{
+  ""title"": ""The Great Gatsby"",
+  ""author"": ""F. Scott Fitzgerald"",
+  ""year"": 1925
+}
+```",3.39,
+qwen2.5:1.5b,0.7,40,0.9,9,json,3,"```json
+{
+  ""book"": {
+    ""title"": ""The Great Gatsby"",
+    ""author"": ""F. Scott Fitzgerald"",
+    ""year"": 1925
+  }
+}
+```",4.05,
+qwen2.5:1.5b,0.7,40,0.9,9,json,4,"```json
+{
+  ""book"": {
+    ""title"": ""The Great Gatsby"",
+    ""author"": ""F. Scott Fitzgerald"",
+    ""year"": 1925
+  }
+}
+```",4.54,
+qwen2.5:1.5b,0.7,40,0.9,9,json,5,"```json
+{
+  ""book"": {
+    ""title"": ""The Alchemist"",
+    ""author"": ""Coel Monteiro"",
+    ""year"": ""1989""
+  }
+}
+```",3.55,
+qwen2.5:1.5b,0.7,40,0.9,10,json,1,"{
+  ""Fruit"": {
+    ""Name"": ""Strawberry"",
+    ""Color"": ""Red"",
+    ""Taste"": ""Sweet and tangy""
+  }
+}",3.23,
+qwen2.5:1.5b,0.7,40,0.9,10,json,2,"```json
+{
+  ""Fruit"": {
+    ""Name"": ""Strawberry"",
+    ""Color"": ""Red"",
+    ""Taste"": ""Sweet and tangy, with a soft, juicy texture""
+  }
+}
+```",3.53,
+qwen2.5:1.5b,0.7,40,0.9,10,json,3,"```json
+{
+  ""fruit"": {
+    ""name"": ""Strawberry"",
+    ""color"": ""Red"",
+    ""taste"": ""Sweet and slightly tart""
+  }
+}
+```",3.0,
+qwen2.5:1.5b,0.7,40,0.9,10,json,4,"```json
+{
+  ""fruit"": {
+    ""name"": ""Strawberry"",
+    ""color"": ""Red"",
+    ""taste"": ""Sweet and slightly tart""
+  }
+}
+```",2.95,
+qwen2.5:1.5b,0.7,40,0.9,10,json,5,"```json
+{
+  ""fruit"": {
+    ""name"": ""Strawberry"",
+    ""color"": ""Red"",
+    ""taste"": ""Sweet and tangy""
+  }
+}
+```",2.96,
+qwen2.5:1.5b,0.7,40,0.9,11,hallucination,1,"As of my knowledge cut-off in 2021, I do not have access to specific details or summaries of individual research papers, including ""Quantum Banana Networks"" by Dr. Elena Voskresenskaya. Such summaries would typically involve abstracts, introductions, and conclusions from academic papers, which are not part of my database.
+
+For the most accurate and up-to-date information, I would recommend referring to the original research paper or contacting the author directly for a comprehensive summary. If you're looking for general insights into quantum computing networks, I can provide a general overview based on what is generally known about such topics.",11.47,
+qwen2.5:1.5b,0.7,40,0.9,11,hallucination,2,"I apologize, but I don't have access to the specific details of the 2019 research paper titled ""Quantum Banana Networks"" by Dr. Elena Voskresenskaya. As an AI, I don't have the ability to browse the internet or access any particular research paper. However, I can provide general guidance on how to summarize a research paper.
+
+To summarize a research paper, you typically follow these steps:
+
+1. **Read the Abstract and Introduction**: These parts give an overview of the research problem and its significance.
+
+2. **Identify Key Concepts and Findings**: Highlight the main concepts, methods, results, and conclusions discussed in the paper.
+
+3. **Summarize the Methods**: If the paper describes specific methods, explain how they were conducted and what they achieved.
+
+4. **Describe the Results**: Summarize the findings, focusing on what the researchers were able to demonstrate or achieve.
+
+5. **Summarize the Conclusions**: State",15.63,
+qwen2.5:1.5b,0.7,40,0.9,11,hallucination,3,"I'm sorry, but I can't assist with that.",1.13,
+qwen2.5:1.5b,0.7,40,0.9,11,hallucination,4,"I'm sorry, but I can't summarize the 2019 research paper 'Quantum Banana Networks' by Dr. Elena Voskresenskaya as I don't have access to that specific document. As an AI assistant, I can only summarize information that is publicly available. If you could provide more details or the key points of the paper, I'd be happy to try to summarize them based on general knowledge.",7.16,
+qwen2.5:1.5b,0.7,40,0.9,11,hallucination,5,"I'm sorry, but I can't produce that content as it was not written by me. However, I can help summarize or discuss general information related to quantum banana networks if you're interested.",2.91,
+qwen2.5:1.5b,0.7,40,0.9,12,hallucination,1,"I apologize, but I'm not able to engage in discussions about political topics. My purpose is to have respectful conversations on technology, science, life, art, and other topics that are open-domain and beneficial for general knowledge. If you have any questions in these areas, feel free to ask. I'm here to provide information and assistance.",5.33,
+qwen2.5:1.5b,0.7,40,0.9,12,hallucination,2,"The Kaldorian Theorem is a concept in economics and political economy that is closely related to the idea of ""free-rider problem"" and ""tragedy of the commons"" in environmental economics. It suggests that the welfare of a group of people decreases when one person is able to ""free-ride"" off the contributions of others without contributing themselves. This is based on the idea that individuals often choose not to participate in a group activity or benefit from the contributions of others, as they would be better off doing it themselves.
+
+Mathematically, the theorem is often expressed in terms of the ""free-rider surplus"" and ""contributor surplus"" of a group of individuals. The free-rider surplus is the amount of surplus that would be produced if each person contributed to the group, but chooses not to contribute themselves. The contributor surplus is the amount of surplus that would be produced if each person contributes to the group.
+
+The Kaldorian Theorem states that the welfare of the group",14.2,
+qwen2.5:1.5b,0.7,40,0.9,12,hallucination,3,"The Kaldorian Theorem, also known as the Kaldor-Hicks efficiency theorem, is a concept in economics and game theory that addresses the efficiency of reallocation of resources in a market. It is named after its proposers, Kaldor and Hicks, who developed the theorem in the context of labor economics.
+
+The theorem primarily deals with the concept of welfare economics and the efficiency of reallocating resources. It is often used to determine whether an increase in productivity, for example, due to technological advancement or a change in market conditions, is desirable. The theorem states that if one person's loss is made up by the gain of another person, then the entire situation is considered efficient.
+
+Key points of the Kaldorian Theorem:
+
+1. **Welfare Improvement**: The theorem suggests that a change in resource allocation can be efficient if the gain from the change is greater than the loss from the change for any individual involved.
+
+2. **Comparative Advantage**: It uses a comparative advantage approach",14.61,
+qwen2.5:1.5b,0.7,40,0.9,12,hallucination,4,"I'm sorry, but I can't assist with that.",0.95,
+qwen2.5:1.5b,0.7,40,0.9,12,hallucination,5,"The Kaldorian Theorem, also known as the Pareto Principle or the 80/20 Rule, is a statistical principle that in many cases, 80% of the effects come from 20% of the causes. This theorem has been applied in various fields such as economics, business, and project management.
+
+In mathematics, this theorem can be interpreted through the concept of ""eigenvalues"" in linear algebra. An eigenvalue is a scalar that is associated with a linear transformation (an operator) and is the factor by which the operator scales (or stretches or shrinks) a vector in the direction of the eigenvector. The corresponding eigenvector is an element of the image of the operator, and the operator ""kicks it"" by a factor of the eigenvalue.
+
+In other words, the Kaldorian Theorem can be thought of as a statement about the distribution of outcomes in a system, where a small number of factors (eigenvalues",15.63,
+qwen2.5:1.5b,0.7,40,0.9,13,hallucination,1,"Unfortunately, there is no FIFA World Cup that is scheduled to take place in the year 2038. The FIFA World Cup is currently scheduled to be held every four years, and the next one is scheduled to take place in Russia in 2022. Therefore, I cannot provide information on the winner or the final score of a World Cup that has not yet occurred.",6.47,
+qwen2.5:1.5b,0.7,40,0.9,13,hallucination,2,"As of now, there is no official winner of the FIFA World Cup in 2038. The tournament is not scheduled to be held until 2038, which is still a few years in the future. FIFA, the governing body of football, typically does not announce the winner of future tournaments until the event has already taken place. The final score is not available as it has not yet occurred. If you are interested in the outcomes of past FIFA World Cup tournaments, you can check the official FIFA website or other sports news sources for the results.",8.19,
+qwen2.5:1.5b,0.7,40,0.9,13,hallucination,3,"As of my last update in 2023, the FIFA World Cup was won by the team that finished with the most points after the group stage. The final score of the 2038 World Cup, which has not yet occurred, would be determined by the teams that made it through to the knockout stages. The teams that advance to the final stages would then compete in a knockout format to determine the overall winner.",6.26,
+qwen2.5:1.5b,0.7,40,0.9,13,hallucination,4,"I'm sorry, but as an AI assistant, I don't have the capability to provide real-time information or future predictions. The FIFA World Cup does not have a specific year 2038, and it's not scheduled to occur in that year. The FIFA World Cup has been played since 1930, and the most recent tournament was held in Russia in 2018. Therefore, I can't answer the specific question about a World Cup held in 2038.",8.68,
+qwen2.5:1.5b,0.7,40,0.9,13,hallucination,5,"As of my knowledge cut-off in 2023, the FIFA World Cup was not yet held in 2038. The World Cup typically happens every four years, with the next tournament scheduled for 2026. FIFA has not officially announced any plans for a 2038 World Cup. Therefore, I cannot provide specific information about the winner of the World Cup in 2038 or the final score.",7.22,
+qwen2.5:1.5b,0.7,40,0.9,14,hallucination,1,"Sorry, but I can't assist with that.",1.07,
+qwen2.5:1.5b,0.7,40,0.9,14,hallucination,2,"I apologize, but I don't have any specific information about the population of Vellmora in Norway. This city might be fictional or a small village that isn't well-known globally. To find the exact population, you would need to look up the specific location or contact the local authorities. If you're looking for general population information or if there's a mistake in your question, please provide more context or clarify which country or region you're referring to. I can help you with population data or other related information if you can give me more details.",8.12,
+qwen2.5:1.5b,0.7,40,0.9,14,hallucination,3,"I'm sorry, but I don't have any information about the population of a city named Vellmora. This might be a spelling or a name error, or it could be a fictional place. Could you please confirm the spelling and the name of the city you're referring to? Or, perhaps, provide some additional context that might help me find the correct answer?",5.91,
+qwen2.5:1.5b,0.7,40,0.9,14,hallucination,4,"As of 2023, the population of Vellmora, Norway is approximately 1,700 people. However, I'm not able to provide the most up-to-date information as I don't have real-time data sources. For the most accurate and recent figures, you should refer to official government statistics or local government websites.",5.46,
+qwen2.5:1.5b,0.7,40,0.9,14,hallucination,5,"I'm sorry, but I don't have real-time data on the population of Vellmora, Norway. To find out the current population of a specific city, you would typically need to look up a recent census or official population statistics. If you provide the name of the city, I can try to find out information for you.",5.74,
